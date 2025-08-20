@@ -1,0 +1,107 @@
+#big{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: li;
+    left: 0%;
+    top: 0;
+}
+#menu{
+    position: absolute;
+    margin-top: 2%;
+    margin-left: 5%;
+}
+#word{
+    position: absolute;
+    width: 50%;
+    height: 86%;
+    margin-top: 6.5%;
+}
+#img{
+    position: absolute;
+    background-image: url(picture/newVpayMobile.a3b6bb12.png);
+    margin-left: 50%;
+    width: 40%;
+    height: 75%;
+    background-size: cover;
+    margin-top: 11%;
+}
+.one{
+    position: absolute;
+    margin-top: 4%;
+    margin-left: 80%;
+    top: 2%;
+    color: rgb(57, 56, 56);
+    text-decoration: none;
+}
+.two{
+    position: absolute;
+    margin-top: 4%;
+    margin-left: 170%;
+    top: 2%;
+    color: rgb(57, 56, 56);
+    text-decoration: none;
+}
+.three{
+    position: absolute;
+    margin-top: 4%;
+    margin-left: 260%;
+    top: 2%;
+    color: rgb(57, 56, 56);
+    text-decoration: none;
+}
+.four{
+    position: absolute;
+    margin-top: 4%;
+    margin-left: 370%;
+    top: 2%;
+    color: rgb(57, 56, 56);
+    text-decoration: none;
+}
+.five{
+    position: absolute;
+    margin-left: 790%;
+    background-color: rgb(246, 29, 29);
+    border: none;
+    margin-top: 0%;
+    width: 130%;
+    padding: 13px;
+    color: white;
+}
+.six{
+    position: absolute;
+    margin-left: 35%;
+    margin-top: 18%;
+    font-size: 61px;
+    color: rgb(109, 2, 61);
+}
+.seven{
+    position: absolute;
+    margin-left: 34.5%;
+    margin-top: 52%;
+}
+
+.eight{
+    position: absolute;
+    margin-left: 35%;
+    margin-top: 69%;
+    width: 23%;
+    border: none;
+    background-color: rgb(246, 29, 29);
+    color: white;
+    padding: 8.5px;
+    border-radius: 5px;
+}
+
+.nine{
+    position: absolute;
+    margin-left: 60%;
+    margin-top: 69%;
+    width: 23%;
+    border: none;
+    color: rgb(246, 29, 29);
+    padding: 8.5px;
+    border-radius: 5px;
+    background-color: rgb(241, 225, 225);
+
+}
